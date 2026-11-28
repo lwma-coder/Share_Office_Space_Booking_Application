@@ -1,6 +1,10 @@
 package com.example.shareofficespacebookingapplication;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -20,5 +24,21 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        // Find the button
+        Button btn = findViewById(R.id.btn_01);
+        // Set button behavior
+        btn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Toast.makeText(MainActivity.this, "Clinking button", Toast.LENGTH_SHORT).show();
+                goToThirdActivity();
+            }
+        });
     }
+    public void goToThirdActivity(){
+        Intent intent = new Intent(this, MainActivity3.class);
+        startActivity(intent);
+        }
+
 }

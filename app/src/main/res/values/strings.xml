@@ -5,4 +5,10 @@
     <string name="login">Login</string>
     <string name="user_name">User name</string>
     <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="staff">Staff</string>
+    <string name="view">View</string>
+    <string name="book_req">Book Req</string>
+    <string name="cancel_req">Cancel Req</string>
+    <string name="view_own_booking">View own booking</string>
 </resources>
