@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Share Office Space Booking Application</string>
+    <string name="enter">Enter</string>
+    <string name="title_word">Share Office Space Booking System</string>
+    <string name="login">Login</string>
+    <string name="user_name">User name</string>
+    <string name="password">Password</string>
 </resources>
