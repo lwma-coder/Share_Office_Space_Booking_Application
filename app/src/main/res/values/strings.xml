@@ -16,4 +16,5 @@
     <string name="end_date">End date</string>
     <string name="end_time">End time</string>
     <string name="room_type">Room type</string>
+    <string name="view_list">View list</string>
 </resources>
