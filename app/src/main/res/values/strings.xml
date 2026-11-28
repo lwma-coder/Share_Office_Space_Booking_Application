@@ -11,4 +11,9 @@
     <string name="book_req">Book Req</string>
     <string name="cancel_req">Cancel Req</string>
     <string name="view_own_booking">View own booking</string>
+    <string name="start_date">Start date</string>
+    <string name="start_time">Start time</string>
+    <string name="end_date">End date</string>
+    <string name="end_time">End time</string>
+    <string name="room_type">Room type</string>
 </resources>
