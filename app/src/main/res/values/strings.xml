@@ -17,4 +17,5 @@
     <string name="end_time">End time</string>
     <string name="room_type">Room type</string>
     <string name="view_list">View list</string>
+    <string name="own_book_list">Own booking list</string>
 </resources>

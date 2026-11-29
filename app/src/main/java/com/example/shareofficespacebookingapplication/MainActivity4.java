@@ -31,7 +31,7 @@ public class MainActivity4 extends AppCompatActivity {
         btn5.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Toast.makeText(MainActivity4.this, "Clinking button", Toast.LENGTH_SHORT).show();
+                // Toast.makeText(MainActivity4.this, "Clinking button", Toast.LENGTH_SHORT).show();
                 goToFifthActivity();
             }
         });

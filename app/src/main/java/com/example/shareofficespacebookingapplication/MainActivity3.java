@@ -1,5 +1,6 @@
 package com.example.shareofficespacebookingapplication;
 
+import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
@@ -12,7 +13,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public class MainActivity3 extends AppCompatActivity {
+public class MainActivity3 extends AppCompatActivity implements View.OnClickListener{
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -27,21 +28,37 @@ public class MainActivity3 extends AppCompatActivity {
 
         // Find the button
         Button btn1 = findViewById(R.id.btn_0301);
+        Button btn2 = findViewById(R.id.btn_0302);
+        Button btn3 = findViewById(R.id.btn_0303);
+        Button btn4 = findViewById(R.id.btn_0304);
         // Set button behavior
-        btn1.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Toast.makeText(MainActivity3.this, "Clinking button", Toast.LENGTH_SHORT).show();
-                goToForthActivity();
-            }
-        });
-    }
-    public void goToForthActivity(){
-        Intent intent = new Intent(this, MainActivity4.class);
-        startActivity(intent);
+        btn1.setOnClickListener(this);
+        btn2.setOnClickListener(this);
+        btn3.setOnClickListener(this);
+        btn4.setOnClickListener(this);
+
     }
 
+    // Select which click
+    @Override
+    public void onClick(View v) {
+        int id = v.getId();
 
-
-
+        if (id == R.id.btn_0301) {
+            Intent intent = new Intent(this, MainActivity4.class);
+            startActivity(intent);
+        }
+        else if (id == R.id.btn_0302) {
+            Intent intent = new Intent(this, MainActivity6.class);
+            startActivity(intent);
+        }
+        else if (id == R.id.btn_0303) {
+            Intent intent = new Intent(this, MainActivity7.class);
+            startActivity(intent);
+        }
+        else if (id == R.id.btn_0304) {
+            Intent intent = new Intent(this, MainActivity8.class);
+            startActivity(intent);
+        }
+    }
 }
